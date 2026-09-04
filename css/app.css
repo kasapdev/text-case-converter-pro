@@ -12,7 +12,12 @@
 #statusBadge .status-dot {
   width: 8px; height: 8px; border-radius: 50%;
   background: var(--text-muted); flex: none;
+  transition: background var(--dur-2), box-shadow var(--dur-2);
 }
+#statusBadge.is-valid {
+  background: var(--success-soft); color: var(--success); border-color: transparent;
+}
+#statusBadge.is-valid .status-dot { background: var(--success); box-shadow: 0 0 10px var(--success); }
 
 /* ===================== Input panel ===================== */
 .input-panel { padding: 0; overflow: hidden; }
